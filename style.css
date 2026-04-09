@@ -1,0 +1,60 @@
+/* 
+#labib{
+     background-color: black; 
+}*/
+ 
+
+
+
+
+
+
+
+#array{
+    background-color: red;
+    color: green;
+    font-size: 30px;
+    text-align: center;
+}
+
+#btn{
+    background-color: aqua;
+    padding: 20px;
+    margin-top: 50px;
+    color: teal;
+    font-size: 20px;
+}
+
+
+#output {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+
+    
+}
+
+#output.p{
+    counter-reset: black;
+    font-size: 50px;
+}
+
+.card {
+    background: #1e1e1e;
+    color: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: teal;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: teal;
+}
